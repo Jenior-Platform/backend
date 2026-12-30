@@ -1,5 +1,6 @@
 @ApplicationModule(
-        displayName = "Identity"
+        displayName = "Identity",
+        allowedDependencies = {}
 )
 package com.jenior.api.identity;
 
